@@ -1,2 +1,2 @@
 # wp-cicd-project
-Working with CI/CD using docker
+Working with CI/CD using docker for WpordPress
