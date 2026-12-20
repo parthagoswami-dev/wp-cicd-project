@@ -1,2 +1,2 @@
-# wp-72-cicd
+# wp-cicd
 Working with CI/CD using docker
